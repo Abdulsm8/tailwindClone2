@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Include Font Awesome v6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Tailwind page</title>
+</head>
+
+<body class="bg-white overflow-x-hidden sm:overflow-x-hidden font-[roboto slab]">
+
+    <!-- Navigation Section -->
+    <nav class="sticky top-0 z-50 bg-white p-4 flex justify-between items-center shadow-md">
+        <!-- Logo and Language Selector -->
+        <div class="flex items-center space-x-4 md:space-x-8">
+            <img src="https://html.webtend.net/landio/assets/img/logo-1.png" alt="Logo" class="h-8 md:h-auto">
+            <!-- Language dropdown - hidden on mobile, visible on medium+ screens -->
+            <button
+                class="hidden md:flex bg-gray-100 py-2 md:py-3 text-black px-4 md:px-6 rounded-full items-center space-x-2 hover:cursor-pointer">
+                <i class="fa fa-globe text-blue-500" aria-hidden="true"></i>
+                <span class="hidden sm:inline">English</span>
+                <i class="fa fa-chevron-down text-sm px-2" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <!-- Navigation Links -->
+        <!-- Hidden on small screens, visible on medium+ -->
+        <div class="hidden md:flex space-x-4 items-center">
+            <!-- Demos Dropdown -->
+            <div class="relative group">
+                <button class="text-blue-700 font-semibold hover:text-primary transition-colors flex items-center">
+                    Demos
+                    <i class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform"></i>
+                </button>
+                <div
+                    class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10 border border-gray-100">
+                    <div class="py-2">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Saas</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            SEO</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            App</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Chatbot</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Consultant</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Fintech</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Software</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            E-wallet</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Webiner</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home Page
+                            Fitness</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Home
+                            Cryptocurrency</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Dropdown -->
+            <div class="relative group">
+                <button
+                    class="text-black font-semibold hover:text-primary hover:text-blue-700 transition-colors flex items-center">
+                    Services
+                    <i class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform"></i>
+                </button>
+                <div
+                    class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10 border border-gray-100">
+                    <div class="py-2">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Services</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Service
+                            Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pages Dropdown -->
+            <div class="relative group">
+                <button
+                    class="text-gray-600 font-semibold hover:text-primary hover:text-blue-700 transition-colors flex items-center">
+                    Pages
+                    <i class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform"></i>
+                </button>
+                <div
+                    class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10 border border-gray-100">
+                    <div class="py-2">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">About Us</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Our Team</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Pricing</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Dropdown -->
+            <div class="relative group">
+                <button
+                    class="text-gray-600 font-semibold hover:text-primary hover:text-blue-700 transition-colors flex items-center">
+                    Blog
+                    <i class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform"></i>
+                </button>
+                <div
+                    class="absolute left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10 border border-gray-100">
+                    <div class="py-2">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Blog
+                            Standard</a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Blog Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <button class="text-gray-600 font-semibold hover:text-blue-700">
+                Contact
+            </button>
+        </div>
+
+        <!-- Search and CTA Buttons -->
+        <div class="flex items-center">
+
+            <button id="searchToggle" class="hidden md:block text-lg">
+                <i class="fa fa-search"></i>
+            </button>
+
+            <span class="text-lg m-2 md:m-5 text-gray-400 hidden md:block">|</span>
+
+            <!-- Mobile menu button - visible only on small screens -->
+            <button class="md:hidden text-gray-600 mr-4">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+
+            <!-- CTA Button - responsive sizing -->
+            <button
+                class="px-4 py-2 md:px-6 md:py-3 bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200/50 hover:bg-black transition-colors cursor-pointer text-sm md:text-base">
+                Get Started <i class="fa fa-arrow-right ml-1" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-12 md:py-24 bg-gradient-to-br from-white to-blue-100 overflow-hidden relative">
+        <!-- Background particles with fixed positioning to prevent horizontal movement -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <img src="https://html.webtend.net/landio/assets/img/particle/particle-3.png" alt="Particle"
+                class="absolute top-10 right-5 md:right-20 w-16 md:w-auto animate-pulse">
+            <img src="https://html.webtend.net/landio/assets/img/particle/particle-1.png" alt="Particle"
+                class="absolute bottom-20 left-5 md:left-10 w-16 md:w-auto animate-bounce">
+            <img src="https://html.webtend.net/landio/assets/img/particle/particle-2.png" alt="Particle"
+                class="absolute top-32 left-5 md:left-20 w-12 md:w-auto animate-ping">
+            <img src="https://html.webtend.net/landio/assets/img/particle/particle-4.png" alt="Particle"
+                class="absolute bottom-10 left-10 md:left-20 w-12 md:w-auto animate-pulse">
+            <img src="https://html.webtend.net/landio/assets/img/particle/heading-line.png" alt="Particle"
+                class="mx-auto my-auto absolute top-52 left-178 transform -translate-x-1/2 -translate-y-1/2 w-18 md:w-45 drop-shadow-lg drop-shadow-blue-800">
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <!-- Badge and tagline with responsive layout -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-2 md:gap-4 mb-6">
+                    <span
+                        class="bg-indigo-200 font-semibold text-blue-700 px-4 py-2 md:px-8 md:py-3 rounded-full text-sm md:text-base">
+                        Save 25%
+                    </span>
+                    <span class="text-lg md:text-xl text-blue-700 font-semibold">
+                        Faster Solutions
+                    </span>
+                </div>
+
+                <!-- Main heading with responsive text sizing -->
+                <h1 class="text-4xl md:text-6xl lg:text-6xl font-bold text-gray-800  leading-tight">
+                    Build your <span
+                        class="text-blue-700 mx-4 font-extrabold drop-shadow-xs drop-shadow-blue-800">Saas</span>
+                    landing pages with
+                    us
+                </h1>
+
+                <!-- CTA buttons with responsive layout -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-8">
+                    <button
+                        class="px-6 py-3 font-semibold bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200/50 hover:bg-black transition-colors cursor-pointer w-full sm:w-auto">
+                        Saas Solution <i class="fa fa-arrow-right ml-2" aria-hidden="true"></i>
+                    </button>
+                    <button
+                        class="px-6 py-3 font-semibold border border-gray-300 rounded-full hover:bg-black hover:text-white transition-colors cursor-pointer w-full sm:w-auto">
+                        Learn More <i class="fa fa-arrow-right ml-2" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dashboard Image Section -->
+    <div class="container mx-auto px-4 py-10 md:py-16">
+        <img src="https://html.webtend.net/landio/assets/img/hero/app-dashboard.jpg" alt="App Dashboard"
+            class="mx-auto w-full rounded-xl shadow-lg animate-[bounce_10s_ease-in-out_infinite]">
+    </div>
+
+    <!-- Features Section -->
+    <div class="container mx-auto px-4 py-8 md:py-16">
+        <div class="flex flex-col md:flex-row gap-8">
+
+            <!-- Card 1: Core Features -->
+            <div class="bg-white  rounded-xl flex-1">
+                <button
+                    class="bg-indigo-200 cursor-text text-blue-900 font-bold px-4 py-1 rounded-full mb-4 text-lg md:text-base">
+                    Core Features
+                </button>
+                <h3 class="text-xl py-6 md:text-4xl font-bold text-gray-800 mb-4">How can we help your problems</h3>
+                <p class="text-gray-600 py-3 mb-6 ">Sed perspicias unde omnis iste natus error voluptatem accusantium
+                    dolorem
+                    laudanme totam rem aperiam eaque quae.</p>
+                <button
+                    class="px-6 py-6 md:px-6 md:py-3 bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200/50 hover:bg-black transition-colors cursor-pointer text-sm md:text-base">
+                    Learn More <i class="fa fa-arrow-right ml-1" aria-hidden="true"></i>
+                </button>
+            </div>
+
+
+            <!-- Card 2: Image with Button -->
+            <div class="relative rounded-xl shadow-lg overflow-hidden flex-1 group">
+                <img src="https://html.webtend.net/landio/assets/img/feature/01.png" alt="Feature 1"
+                    class="w-80 h-80 mx-auto object-contain">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-800 mb-4">
+                        Faster and Trusted Growth Solutions
+                    </h3>
+                    <button class="bg-white border border-blue-900  text-blue-700 px-4 py-3 rounded-full">
+                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <span class="absolute top-0 left-0 w-full h-1 bg-blue-600"></span>
+
+            </div>
+            <!-- Card 3: Image with Button -->
+            <div
+                class="relative bg-white rounded-xl shadow-lg overflow-hidden flex-1 group transition-all duration-300">
+                <img src="https://html.webtend.net/landio/assets/img/feature/02.png" alt="Feature 1"
+                    class="w-80 h-80 mx-auto object-contain">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-800 mb-4">
+                        Strategy buildup for
+                        web software
+                    </h3>
+                    <button
+                        class="bg-white border border-gray-300 text-blue-700 px-4 py-3 rounded-full group-hover:border-blue-900 transition">
+                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <span
+                    class="absolute top-0 left-0 w-0 h-1 bg-blue-600 transition-all duration-500 group-hover:w-full"></span>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="flex flex-col md:flex-row justify-center items-center gap-8 mx-auto px-6 py-8 md:py-16">
+
+        <!-- Image Card -->
+        <div class="relative w-full md:w-1/2 bg-white rounded-xl shadow-lg overflow-visible">
+            <!-- Main image -->
+            <img src="https://html.webtend.net/landio/assets/img/preview-gallery/manage-data-1.jpg" alt="Main-image"
+                class="w-100 h-70 md:h-80 object-fit rounded-t-xl rounded-4xl shadow-2xl overflow-visible ml-4">
+
+            <!-- Overlay images-->
+            <div class="absolute inset-0 flex items-center justify-center">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/manage-data-4.jpg"
+                    alt="manage data overlay"
+                    class="absolute w-70 h-90 object-fit border-4 border-white shadow-lg transform translate-x-[-150px] translate-y-[250px] animate-[bounce_5s_ease-in-out_infinite]">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/manage-data-2.jpg"
+                    alt="manage data overlay"
+                    class="absolute w-80 h-52 object-fit rounded-xl border-4 border-white shadow-lg transform translate-x-[-60px] translate-y-[30px] animate-pulse">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/manage-data-6.jpg"
+                    alt="manage data Overlay"
+                    class="absolute w-72 h-42 object-fit rounded-xl border-4 border-white shadow-lg transform translate-x-[195px] translate-y-[125px] animate-[ping_3s_ease-in-out_infinite]">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/manage-data-3.jpg"
+                    alt="manage data Overlay"
+                    class="absolute w-70 h-75 object-fit rounded-xl border-4 border-white shadow-lg transform translate-x-[180px] translate-y-[25px] aninmate-[bounce_1s_ease-in-out_infinite]">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/manage-data-5.jpg"
+                    alt="manage data Overlay"
+                    class="absolute w-62 h-82 object-fit rounded-xl border-4 border-white shadow-lg transform translate-x-[120px] translate-y-[180px] animate-pulse">
+            </div>
+        </div>
+
+        <!-- Text Card -->
+        <div class="bg-white rounded-xl flex-1 p-6 md:p-8 shadow-md relative overflow-hidden">
+            <button
+                class="bg-indigo-200 cursor-text text-blue-900 font-bold px-4 py-1 rounded-full mb-4 text-lg md:text-base">
+                Data Analysis
+            </button>
+            <h3 class="text-xl md:text-4xl font-bold text-gray-800 mb-4">Manage your data Analysis easily</h3>
+            <p class="text-gray-600 mb-6">Quis autem vel eum iure reprehenderit quin voluptate velit esse quam molesti
+                consequatur velillum qui dolorem eum fugiate</p>
+            <ul class="list-none text-gray-600 space-y-3 mb-6">
+                <li><i class="fa fa-check text-blue-700 mr-3"></i> Unlimited Design Possibility</li>
+                <li><i class="fa fa-check text-blue-700 mr-3"></i> Beautiful Mobile Apps</li>
+                <li><i class="fa fa-check text-blue-700 mr-3"></i> Easy Project Management</li>
+            </ul>
+            <button
+                class="px-6 py-3 bg-blue-700 text-white rounded-full shadow-lg hover:bg-black transition-colors text-sm md:text-base">
+                Learn More <i class="fa fa-arrow-right ml-1" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="min-h-[150vh] bg-slate-900 text-white px-4 py-20 mt-8 relative overflow-hidden">
+        <!-- Header Section -->
+        <div class="flex flex-col items-center text-center space-y-6 max-w-4xl mx-auto">
+            <button class="bg-indigo-600 text-white text-xl font-semibold px-6 py-2 rounded-full shadow">
+                What We Do
+            </button>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-8">
+                We offer smart SaaS solutions <br class="hidden sm:block" />
+                for better business
+            </h2>
+        </div>
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+            <!-- Card 1 -->
+            <div
+                class="group flex justify-center items-center gap-5 shadow-2xl border border-gray-800 py-10 px-5 md:mt-8 mt-15 mb-8 mx-8">
+                <img src="https://html.webtend.net/landio/assets/img/fancy-icon-box/01.png" alt="Particle"
+                    class="w-auto md:w-auto transform transition duration-700 ease-in-out group-hover:rotate-180 group-hover:scale-x-[-1]">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Easy editable</h2>
+                    <p class="text-gray-300">Quis autem veleum iure reprehende quin voluptate velit esse quam molesti
+                        conseqtur velillum dolorem eum fugiate</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="group flex justify-center items-center gap-10 shadow-2xl border border-gray-800 py-10 px-5 m-8">
+                <img src="https://html.webtend.net/landio/assets/img/fancy-icon-box/02.png" alt="Particle"
+                    class="w-auto md:w-auto transform transition duration-700 ease-in-out group-hover:rotate-180 group-hover:scale-x-[-1]">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Fully Responsive</h2>
+                    <p class="text-gray-300">Again is there anyone who loves pursues or desires to obtain pain of itself
+                        because it is pain but because occasionally</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="group flex justify-center items-center gap-10 shadow-2xl border border-gray-800 py-10 px-5 m-8">
+                <img src="https://html.webtend.net/landio/assets/img/fancy-icon-box/03.png" alt="Particle"
+                    class="w-auto md:w-auto transform transition duration-700 ease-in-out group-hover:rotate-180 group-hover:scale-x-[-1]">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Easy editable</h2>
+                    <p class="text-gray-300">Again is there anyone who loves pursues or desires to obtain pain of itself
+                        because it is pain but because occasionally</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="group flex justify-center items-center gap-10 shadow-2xl border border-gray-800 py-10 px-5 m-8">
+                <img src="https://html.webtend.net/landio/assets/img/fancy-icon-box/04.png" alt="Particle"
+                    class="w-auto md:w-auto transform transition duration-700 ease-in-out group-hover:rotate-180 group-hover:scale-x-[-1]">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Creative Design</h2>
+                    <p class="text-gray-300">Again is there anyone who loves pursues or desires to obtain pain of itself
+                        because it is pain but because occasionally</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="group flex justify-center items-center gap-10 shadow-2xl border border-gray-800 py-10 px-5 m-8">
+                <img src="https://html.webtend.net/landio/assets/img/fancy-icon-box/05.png" alt="Particle"
+                    class="w-auto md:w-auto transform transition duration-700 ease-in-out group-hover:rotate-180 group-hover:scale-x-[-1]">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Well Documentation</h2>
+                    <p class="text-gray-300">Again is there anyone who loves pursues or desires to obtain pain of itself
+                        because it is pain but because occasionally</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="group flex justify-center items-center gap-10 shadow-2xl border border-gray-800 py-10 px-5 m-8">
+                <img src="https://html.webtend.net/landio/assets/img/fancy-icon-box/06.png" alt="Particle"
+                    class="w-auto md:w-auto transform transition duration-700 ease-in-out group-hover:rotate-180 group-hover:scale-x-[-1]">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Quick Linkup</h2>
+                    <p class="text-gray-300">Again is there anyone who loves pursues or desires to obtain pain of itself
+                        because it is pain but because occasionally</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-6 place-items-center mx-8 py-12 px-4 mt-15 ">
+        <div class="justify-center items-right col-span-2 mx-8 mb-8 md:mb-0">
+            <button
+                class=" bg-indigo-200 cursor-text text-blue-900 font-bold px-4 py-1 rounded-full mb-5 text-base md:text-xl">
+                Core Statices
+            </button>
+            <h2 class="text-4xl font-bold mb-5">Get instant growth result for saas</h2>
+            <p class="text-gray-600 py-3 mb-8 text-xl">Sed ut perspiciatis unde omnis natus error sit voluptatem
+                accusantium
+                doloremque udantium, totam rem aperiam eaque.</p>
+            <div class="grid md:grid-cols-2 md:gap-4">
+                <div class=" m-5 md:m-2">
+                    <i class="fa fa-users text-blue-900 text-5xl" aria-hidden="false"></i>
+                    <h2 class="font-bold text-xl">Build for Real Saas Users</h2>
+                </div>
+                <div class=" m-5 md:m-2">
+                    <i class="fa fa-users text-blue-900 text-5xl" aria-hidden="false"></i>
+                    <h2 class="font-bold text-xl">Process Setup Easily</h2>
+                </div>
+            </div>
+            <button
+                class="px-6 py-3 m-5 cursor-pointer bg-blue-900 text-white rounded-full shadow-lg shadow-blue-400 hover:bg-black transition-colors text-sm md:text-base">
+                Learn More <i class="fa fa-arrow-right ml-1" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="bg-white col-span-4 bg-blue-600 relative rounded-xl overflow-visible mx-8">
+            <img src=" https://html.webtend.net/landio/assets/img/preview-gallery/preview-2-line.png"
+                alt="App Dashboard" class="ml-100 w-90 rounded-xl shadow-lg bg-gray-100">
+
+            <div class="absolute inset-0 flex items-center justify-center">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/core-statistic-1.jpg"
+                    alt="manage data overlay"
+                    class="absolute w-60 h-60 object-fit border-4 border-white shadow-lg transform translate-x-[-50px] translate-y-[-120px] animate-[bounce_5s_ease-in-out_infinite]">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/core-statistic-2.jpg"
+                    alt="manage data overlay"
+                    class="absolute w-50 h-50 object-fit border-4 border-white shadow-lg transform translate-x-[200px] translate-y-[-120px] ]">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/core-statistic-3.jpg"
+                    alt="manage data overlay"
+                    class="absolute w-50 h-50 object-fit border-4 border-white shadow-lg transform translate-x-[200px] translate-y-[120px] ]">
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/core-statistic-4.jpg"
+                    alt="manage data overlay"
+                    class="absolute w-60 h-60 object-fit border-4 border-white shadow-lg transform translate-x-[-50px] translate-y-[125px]">
+
+            </div>
+        </div>
+    </div>
+    <hr class="m-8 h-2 border-t border-gray-300">
+    <div class="flex flex-col justify-center items-center text-center mt-30 mb-10">
+        <button class="bg-indigo-300 text-xl font-bold text-blue-900 rounded-full py-2 px-3">
+            Our Testimonals
+        </button>
+        <h2 class="text-5xl font-semibold text-slate-900 p-10">What our clients say <br>about solutions</h2>
+    </div>
+    <div class="grid grid-col-1 md:grid-flow-col md:overflow-x-auto  gap-8 mb-30">
+        <div class="flex flex-col justify-center items-center text-center">
+            <i class="fa fa-quote-right text-8xl text-blue-900" aria-hidden="true"></i>
+            <p class="text-xl">
+                Sed ut perspicia unde omnis natus error sit volupt accusantium doloremque laudantium totam rem
+                aperiam
+                eaque quae
+            </p>
+            <img src="https://html.webtend.net/landio/assets/img/testimonial/author-1.png" alt="CEO & Founder"
+                class="w-auto rounded-full h-auto py-6">
+            <p class="text-xl">Michael W. Kirwan</p>
+            <p class="text-xl text-gray-500">CEO & Founder</p>
+        </div>
+        <div class="flex flex-col justify-center items-center text-center">
+            <i class="fa fa-quote-right text-8xl text-blue-900" aria-hidden="true"></i>
+            <p class="text-xl">
+                Sed ut perspicia unde omnis natus error sit volupt accusantium doloremque laudantium totam rem
+                aperiam
+                eaque quae
+            </p>
+            <img src="https://html.webtend.net/landio/assets/img/testimonial/author-2.png" alt="CEO & Founder"
+                class="w-auto rounded-full h-auto py-6">
+            <p class="text-xl">Ricky L. Simpson</p>
+            <p class="text-xl text-gray-500">Web Designer</p>
+        </div>
+        <div class="flex flex-col justify-center items-center text-center">
+            <i class="fa fa-quote-right text-8xl text-blue-900" aria-hidden="true"></i>
+            <p class="text-xl">
+                Sed ut perspicia unde omnis natus error sit volupt accusantium doloremque laudantium totam rem
+                aperiam
+                eaque quae
+            </p>
+            <img src="https://html.webtend.net/landio/assets/img/testimonial/author-3.png" alt="CEO & Founder"
+                class="w-auto rounded-full h-auto py-6">
+            <p class="text-xl">Harold S. Richardson</p>
+            <p class="text-xl text-gray-500">App Developer</p>
+        </div>
+        <div class="flex flex-col justify-center items-center text-center">
+            <i class="fa fa-quote-right text-8xl text-blue-900" aria-hidden="true"></i>
+            <p class="text-xl">
+                Sed ut perspicia unde omnis natus error sit volupt accusantium doloremque laudantium totam rem
+                aperiam
+                eaque quae
+            </p>
+            <img src="images/author-small-6.webp" alt="CEO & Founder" class="w-auto rounded-full h-auto py-6">
+            <p class="text-xl">Michael W. Kirwan</p>
+            <p class="text-xl text-gray-500">CEO & Founder</p>
+        </div>
+    </div>
+
+
+    <!-- Main Dashboard Section -->
+    <div
+        class="relative rounded-xl overflow-hidden min-h-screen bg-indigo-600 grid grid-cols-1 md:grid-cols-2 gap-6 p-4 md:p-8">
+        <!-- Overlay Image Group -->
+        <div class="relative flex items-center justify-center min-h-[300px] md:min-h-[400px]">
+            <!-- Main Image Container -->
+            <div class="relative">
+                <!-- Main Overlay Image -->
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/count-down.png" alt="Main Overlay"
+                    class="w-48 sm:w-56 md:w-80 lg:w-96 opacity-90 drop-shadow-xl">
+
+                <!-- Overlay Top  -->
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/count-down-top.png"
+                    alt="Overlay Top"
+                    class="absolute w-24 sm:w-32 md:w-40 lg:w-48 top-0 right-0 translate-x-1/4 -translate-y-1/4 animate-[bounce_3s_ease-in-out_infinite] opacity-90 drop-shadow-lg">
+
+                <!-- Overlay Bottom  -->
+                <img src="https://html.webtend.net/landio/assets/img/preview-gallery/count-down-bottom.png"
+                    alt="Overlay Bottom"
+                    class="absolute w-20 sm:w-28 md:w-36 lg:w-44 bottom-0 left-0 -translate-x-1/4 translate-y-1/4 animate-[pulse_3s_ease-in-out_infinite] opacity-90 drop-shadow-lg">
+            </div>
+        </div>
+
+        <!-- Follow Stats Section -->
+        <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-center text-white p-10 backdrop-blur-sm bg-indigo-700/60 rounded-xl">
+            <div class="flex flex-col items-center space-y-3">
+                <i class="fas fa-users text-5xl text-white/90"></i>
+                <p class="text-2xl font-extrabold">96,327+</p>
+                <span class="text-sm text-gray-200 font-medium">Daily Active Users</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-3">
+                <i class="fas fa-file-code text-5xl text-white/90"></i>
+                <p class="text-2xl font-extrabold">78,630+</p>
+                <span class="text-sm text-gray-200 font-medium">Projects Completed</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-3">
+                <i class="fas fa-cloud-download-alt text-5xl text-white/90"></i>
+                <p class="text-2xl font-extrabold">56,326+</p>
+                <span class="text-sm text-gray-200 font-medium">Software Downloads</span>
+            </div>
+
+            <div class="flex flex-col items-center space-y-3">
+                <i class="fas fa-gem text-5xl text-white/90"></i>
+                <p class="text-2xl font-extrabold">63,020+</p>
+                <span class="text-sm text-gray-200 font-medium">5-Star Reviews</span>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- App Download Section -->
+
+    <div class="py-12 md:py-24 bg-white mt-16 h-auto overflow-hidden relative md:h-[70vh]">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <img src="https://html.webtend.net/landio/assets/img/particle/cta-left-particle-1.png" alt="Particle"
+                class="absolute top-32 left-5 md:left-20 w-12 md:w-auto max-w-xs">
+            <img src="https://html.webtend.net/landio/assets/img/particle/cta-right-particle-1.png" alt="Particle"
+                class="absolute top-20 right-10 md:right-20 w-12 md:w-auto max-w-xs">
+        </div>
+
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="flex justify-center items-center mb-6">
+                    <span
+                        class="bg-indigo-200 font-semibold text-blue-700 px-4 py-2 md:px-8 md:py-3 rounded-full text-sm md:text-base">
+                        Download Apps
+                    </span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold font-[poppins] leading-tight">
+                    Get our apps very easily, we’re available on store
+                </h2>
+                <p class="mt-4 text-gray-600 text-base sm:text-lg">
+                    Available on both Apple Store and Google Play. Download now and stay connected.
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-3 md:gap-4 my-10">
+                <button aria-label="Download from Apple Store"
+                    class="px-4 py-2 md:px-6 md:py-3 bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200/50 hover:bg-black transition-colors cursor-pointer text-sm md:text-base">
+                    Apple Store <i class="fa-brands fa-apple ml-1"></i>
+                </button>
+                <button aria-label="Download from Play Store"
+                    class="px-4 py-2 md:px-6 md:py-3 bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200/50 hover:bg-black transition-colors cursor-pointer text-sm md:text-base">
+                    PlayStore <i class="fa-solid fa-play ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <hr class="m-8 h-2 border-t border-gray-300">
+
+    <footer class="mt-16 flex flex-col justify-evenly md:flex-row md:gap-8 h-auto bg-white px-6 py-10">
+
+        <div class="md:mt-5 mt-12 text-center">
+            <img src="https://html.webtend.net/landio/assets/img/logo-1.png" alt="Landio Logo" class="mx-auto mb-5">
+            <p class="text-gray-600">Sed ut perspiciatis undmnis iste<br>natus error sit voluptatem<br>accusantium
+                dolore udantiuy<br>totam rem aperiam.</p>
+            <p class="text-xl font-bold mt-5"><i class="fa fa-phone" aria-hidden="true"></i> +012 (345) 678 99</p>
+        </div>
+
+
+        <div class="md:mt-5 mt-12">
+            <h2 class="text-3xl font-bold mb-4">Resources</h2>
+            <ul class="text-gray-600 text-xl space-y-2">
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Saas Development</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Our Products</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">User Strategy</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Blogs & Guides</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Premium Support</a></li>
+            </ul>
+        </div>
+
+
+        <div class="md:mt-5 mt-12">
+            <h2 class="text-3xl font-bold mb-4">Company</h2>
+            <ul class="text-gray-600 text-xl space-y-2">
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">About Landio</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Contact & Support</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Success History</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Setting & Privacy</a></li>
+                <li><i class="fa fa-chevron-right text-xs mx-2"></i><a href="#">Company History</a></li>
+            </ul>
+        </div>
+
+
+        <div class="md:mt-5 mt-12 text-center">
+            <h2 class="text-3xl font-bold mb-5">Follow On</h2>
+            <div class="flex justify-center gap-3 mb-5">
+                <a href="#" class="bg-blue-300 p-4 rounded-full hover:bg-blue-600 hover:text-white transition"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="#" class="bg-blue-300 p-4 rounded-full hover:bg-sky-400 hover:text-white transition"><i
+                        class="fab fa-twitter"></i></a>
+                <a href="#" class="bg-blue-300 p-4 rounded-full hover:bg-pink-600 hover:text-white transition"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="#" class="bg-blue-300 p-4 rounded-full hover:bg-blue-700 hover:text-white transition"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="bg-blue-300 p-4 rounded-full hover:bg-red-600 hover:text-white transition"><i
+                        class="fab fa-youtube"></i></a>
+            </div>
+            <p class="text-gray-600">&copy; 2022 Landio. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
